@@ -1355,6 +1355,29 @@
           "note": "풀이 시간은 파일 시각 기준 추정. 큰 K 에서 int 오버플로 가능"
         }
       ]
+    },
+    "leetcode:remove-k-digits": {
+      "id": "leetcode:remove-k-digits",
+      "platform": "leetcode",
+      "title": "Remove K Digits",
+      "url": "https://leetcode.com/problems/remove-k-digits",
+      "tags": [
+        "greedy",
+        "monotonic-stack",
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "gave_up",
+      "first_date": "2026-12-08",
+      "last_date": "2026-12-08",
+      "file": null,
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "gave_up",
+          "note": "55분. 구간 최솟값 그리디 선택은 맞았지만 매번 k+1칸을 다시 훑어 O(n*k) 시간초과. 스택으로 앞 숫자를 지우는 O(n) 발상 못 떠올림"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1506,14 +1529,27 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "leetcode:remove-k-digits",
+      "title": "Remove K Digits",
+      "date": "2026-12-08",
+      "reason": "약점 주제 1순위(17일 지남), 최근 프로그래머스 연속 → 리트코드로 번갈아",
+      "tags": [
+        "monotonic-stack",
+        "greedy",
+        "string"
+      ],
+      "difficulty": "medium",
+      "outcome": "gave_up"
     }
   ],
   "topics": {
     "string": {
       "solved": 12,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-11-28"
+      "last_date": "2026-12-08"
     },
     "hash-map": {
       "solved": 10,
@@ -1535,9 +1571,9 @@
     },
     "greedy": {
       "solved": 7,
-      "gave_up": 1,
+      "gave_up": 2,
       "solving": 0,
-      "last_date": "2026-11-25"
+      "last_date": "2026-12-08"
     },
     "array": {
       "solved": 29,
@@ -1571,9 +1607,9 @@
     },
     "monotonic-stack": {
       "solved": 5,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-11-21"
+      "last_date": "2026-12-08"
     },
     "simulation": {
       "solved": 3,
@@ -1636,6 +1672,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-08T12:39:05",
+  "updated_at": "2026-12-08T21:18:22",
   "retagged": true
 }
