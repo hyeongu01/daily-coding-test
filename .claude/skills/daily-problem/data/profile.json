@@ -60,7 +60,8 @@
     "src/y2026/m11/D24_MakeTwoQueueSumsEqual.java",
     "src/y2026/m11/D25_ReorderList.java",
     "src/y2026/m11/D26_HIndex.java",
-    "src/y2026/m11/D27_StringCompression.java"
+    "src/y2026/m11/D27_StringCompression.java",
+    "src/y2026/m12/D08_Spicier.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1332,6 +1333,28 @@
           "note": "접근은 빨리 떠올렸는데 구현 구상에 시간 씀. 약 1시간(사용자 추정)"
         }
       ]
+    },
+    "programmers:42626": {
+      "id": "programmers:42626",
+      "platform": "programmers",
+      "title": "Spicier",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42626",
+      "tags": [
+        "heap"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-08",
+      "last_date": "2026-12-08",
+      "file": "src/y2026/m12/D08_Spicier.java",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "solved",
+          "minutes": 27,
+          "note": "풀이 시간은 파일 시각 기준 추정. 큰 K 에서 int 오버플로 가능"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1472,6 +1495,17 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42626",
+      "title": "더 맵게",
+      "date": "2026-12-08",
+      "reason": "약점 주제 보강, 26일 경과, 프로그래머스 비중 보충",
+      "tags": [
+        "heap"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1548,10 +1582,10 @@
       "last_date": "2026-11-28"
     },
     "heap": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-12"
+      "last_date": "2026-12-08"
     },
     "sorting": {
       "solved": 3,
@@ -1602,6 +1636,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-11-28T22:08:58",
+  "updated_at": "2026-12-08T12:39:05",
   "retagged": true
 }
