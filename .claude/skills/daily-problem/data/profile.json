@@ -61,7 +61,8 @@
     "src/y2026/m11/D25_ReorderList.java",
     "src/y2026/m11/D26_HIndex.java",
     "src/y2026/m11/D27_StringCompression.java",
-    "src/y2026/m12/D08_Spicier.java"
+    "src/y2026/m12/D08_Spicier.java",
+    "src/y2026/m12/D09_SpiralMatrix.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1378,6 +1379,29 @@
           "note": "55분. 구간 최솟값 그리디 선택은 맞았지만 매번 k+1칸을 다시 훑어 O(n*k) 시간초과. 스택으로 앞 숫자를 지우는 O(n) 발상 못 떠올림"
         }
       ]
+    },
+    "leetcode:spiral-matrix": {
+      "id": "leetcode:spiral-matrix",
+      "platform": "leetcode",
+      "title": "Spiral Matrix",
+      "url": "https://leetcode.com/problems/spiral-matrix",
+      "tags": [
+        "matrix",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-09",
+      "last_date": "2026-12-09",
+      "file": "src/y2026/m12/D09_SpiralMatrix.java",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "solved",
+          "minutes": 30,
+          "note": "추정 시간"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1542,6 +1566,18 @@
       ],
       "difficulty": "medium",
       "outcome": "gave_up"
+    },
+    {
+      "id": "leetcode:spiral-matrix",
+      "title": "Spiral Matrix",
+      "date": "2026-12-09",
+      "reason": "약점 주제 중 하나, 22일 지남. 같은 난이도에서 익숙해지기",
+      "tags": [
+        "matrix",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1612,10 +1648,10 @@
       "last_date": "2026-12-08"
     },
     "simulation": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-28"
+      "last_date": "2026-12-09"
     },
     "heap": {
       "solved": 4,
@@ -1630,10 +1666,10 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-17"
+      "last_date": "2026-12-09"
     },
     "linked-list": {
       "solved": 5,
@@ -1672,6 +1708,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-08T21:18:22",
+  "updated_at": "2026-12-09T18:02:48",
   "retagged": true
 }
