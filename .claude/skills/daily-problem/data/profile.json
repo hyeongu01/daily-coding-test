@@ -63,7 +63,8 @@
     "src/y2026/m11/D27_StringCompression.java",
     "src/y2026/m12/D08_Spicier.java",
     "src/y2026/m12/D09_SpiralMatrix.java",
-    "src/y2026/m12/D11_MakeBiggestNumber.java"
+    "src/y2026/m12/D11_MakeBiggestNumber.java",
+    "src/y2026/m12/D11_RemoveDuplicateLetters.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1427,6 +1428,31 @@
           "note": "Remove K Digits 포기 후 같은 패턴 변형을 10분에 해결"
         }
       ]
+    },
+    "leetcode:remove-duplicate-letters": {
+      "id": "leetcode:remove-duplicate-letters",
+      "platform": "leetcode",
+      "title": "Remove Duplicate Letters",
+      "url": "https://leetcode.com/problems/remove-duplicate-letters",
+      "tags": [
+        "monotonic-stack/deque",
+        "stack",
+        "greedy",
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "file": "src/y2026/m12/D11_RemoveDuplicateLetters.java",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "solved",
+          "minutes": 60,
+          "note": "힌트 2개 사용: 남은 개수 의미(전체 vs 뒤에 남은), 중복 문자 skip 순서. 시간은 파일 생성~저장 기준 추정"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1616,11 +1642,25 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "leetcode:remove-duplicate-letters",
+      "title": "Remove Duplicate Letters",
+      "date": "2026-12-11",
+      "reason": "큰 수 만들기를 10분에 풀어 같은 패턴에서 조건 하나 더 붙은 문제로 한 단계 확장",
+      "tags": [
+        "greedy",
+        "monotonic-stack",
+        "string",
+        "hash-set"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 13,
+      "solved": 14,
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-11"
@@ -1644,7 +1684,7 @@
       "last_date": "2026-11-20"
     },
     "greedy": {
-      "solved": 8,
+      "solved": 9,
       "gave_up": 2,
       "solving": 0,
       "last_date": "2026-12-11"
@@ -1674,10 +1714,10 @@
       "last_date": "2026-11-24"
     },
     "stack": {
-      "solved": 10,
+      "solved": 11,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-21"
+      "last_date": "2026-12-11"
     },
     "monotonic-stack": {
       "solved": 6,
@@ -1734,10 +1774,10 @@
       "last_date": "2026-11-18"
     },
     "monotonic-stack/deque": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-21"
+      "last_date": "2026-12-11"
     },
     "brute-force": {
       "solved": 1,
@@ -1746,6 +1786,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-11T15:22:26",
+  "updated_at": "2026-12-11T17:05:34",
   "retagged": true
 }
