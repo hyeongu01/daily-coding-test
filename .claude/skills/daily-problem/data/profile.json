@@ -62,7 +62,8 @@
     "src/y2026/m11/D26_HIndex.java",
     "src/y2026/m11/D27_StringCompression.java",
     "src/y2026/m12/D08_Spicier.java",
-    "src/y2026/m12/D09_SpiralMatrix.java"
+    "src/y2026/m12/D09_SpiralMatrix.java",
+    "src/y2026/m12/D11_MakeBiggestNumber.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1402,6 +1403,30 @@
           "note": "추정 시간"
         }
       ]
+    },
+    "programmers:42883": {
+      "id": "programmers:42883",
+      "platform": "programmers",
+      "title": "Make Biggest Number",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42883",
+      "tags": [
+        "greedy",
+        "monotonic-stack",
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-11",
+      "last_date": "2026-12-11",
+      "file": "src/y2026/m12/D11_MakeBiggestNumber.java",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "solved",
+          "minutes": 10,
+          "note": "Remove K Digits 포기 후 같은 패턴 변형을 10분에 해결"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1578,14 +1603,27 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42883",
+      "title": "큰 수 만들기",
+      "date": "2026-12-11",
+      "reason": "복습: Remove K Digits(포기)와 같은 패턴의 더 쉬운 변형, 프로그래머스 비중 보충",
+      "tags": [
+        "greedy",
+        "monotonic-stack",
+        "string"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 12,
+      "solved": 13,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-08"
+      "last_date": "2026-12-11"
     },
     "hash-map": {
       "solved": 10,
@@ -1606,10 +1644,10 @@
       "last_date": "2026-11-20"
     },
     "greedy": {
-      "solved": 7,
+      "solved": 8,
       "gave_up": 2,
       "solving": 0,
-      "last_date": "2026-12-08"
+      "last_date": "2026-12-11"
     },
     "array": {
       "solved": 29,
@@ -1642,10 +1680,10 @@
       "last_date": "2026-11-21"
     },
     "monotonic-stack": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-08"
+      "last_date": "2026-12-11"
     },
     "simulation": {
       "solved": 4,
@@ -1708,6 +1746,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-09T18:02:48",
+  "updated_at": "2026-12-11T15:22:26",
   "retagged": true
 }
