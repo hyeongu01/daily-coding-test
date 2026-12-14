@@ -66,7 +66,8 @@
     "src/y2026/m12/D11_MakeBiggestNumber.java",
     "src/y2026/m12/D11_RemoveDuplicateLetters.java",
     "src/y2026/m12/D12_JewelryShopping.java",
-    "src/y2026/m12/D14_Parentheses.java"
+    "src/y2026/m12/D14_Parentheses.java",
+    "src/y2026/m12/D14_PrinterQueue.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1502,6 +1503,33 @@
           "note": "첫 BOJ, 입력 처리 직접 작성"
         }
       ]
+    },
+    "boj:1966": {
+      "id": "boj:1966",
+      "platform": "boj",
+      "title": "boj:1966",
+      "url": null,
+      "tags": [
+        "queue",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "file": "src/y2026/m12/D14_PrinterQueue.java",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "result": "solved",
+          "minutes": 30,
+          "note": "BOJ 정답. Java 15 에서 Stream.toList() 컴파일 에러를 겪고 for 문으로 해결"
+        },
+        {
+          "date": "2026-12-14",
+          "result": "solved"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1730,6 +1758,18 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:1966",
+      "title": "프린터 큐",
+      "date": "2026-12-14",
+      "reason": "커리큘럼 첫 단계, 한 줄에 값이 여러 개인 입력 연습",
+      "tags": [
+        "queue",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1800,10 +1840,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-09"
+      "last_date": "2026-12-14"
     },
     "heap": {
       "solved": 4,
@@ -1836,10 +1876,10 @@
       "last_date": "2026-11-18"
     },
     "queue": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-25"
+      "last_date": "2026-12-14"
     },
     "tree": {
       "solved": 4,
@@ -1860,6 +1900,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-14T11:14:06",
+  "updated_at": "2026-12-14T12:28:12",
   "retagged": true
 }
