@@ -64,7 +64,8 @@
     "src/y2026/m12/D08_Spicier.java",
     "src/y2026/m12/D09_SpiralMatrix.java",
     "src/y2026/m12/D11_MakeBiggestNumber.java",
-    "src/y2026/m12/D11_RemoveDuplicateLetters.java"
+    "src/y2026/m12/D11_RemoveDuplicateLetters.java",
+    "src/y2026/m12/D12_JewelryShopping.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1453,6 +1454,30 @@
           "note": "힌트 2개 사용: 남은 개수 의미(전체 vs 뒤에 남은), 중복 문자 skip 순서. 시간은 파일 생성~저장 기준 추정"
         }
       ]
+    },
+    "programmers:67258": {
+      "id": "programmers:67258",
+      "platform": "programmers",
+      "title": "Jewelry Shopping",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/67258",
+      "tags": [
+        "sliding-window",
+        "two-pointers",
+        "hash-map"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-12",
+      "last_date": "2026-12-14",
+      "file": "src/y2026/m12/D12_JewelryShopping.java",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "result": "solved",
+          "minutes": 40,
+          "note": "Lv3, 약 40분. 왼쪽 중복 제거 방식 슬라이딩 윈도우로 자력 해결"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1656,6 +1681,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:67258",
+      "title": "보석 쇼핑",
+      "date": "2026-12-12",
+      "reason": "약점 주제 보강(31일 미접촉), 프로그래머스 비중 보완, Lv3으로 한 단계 상향",
+      "tags": [
+        "sliding-window",
+        "two-pointers",
+        "hash-map"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1666,16 +1704,16 @@
       "last_date": "2026-12-11"
     },
     "hash-map": {
-      "solved": 10,
+      "solved": 11,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-24"
+      "last_date": "2026-12-14"
     },
     "sliding-window": {
-      "solved": 6,
+      "solved": 7,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-11"
+      "last_date": "2026-12-14"
     },
     "math": {
       "solved": 6,
@@ -1696,10 +1734,10 @@
       "last_date": "2026-11-26"
     },
     "two-pointers": {
-      "solved": 9,
+      "solved": 10,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-25"
+      "last_date": "2026-12-14"
     },
     "hash-set": {
       "solved": 3,
@@ -1786,6 +1824,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-11T17:05:34",
+  "updated_at": "2026-12-14T10:17:27",
   "retagged": true
 }
