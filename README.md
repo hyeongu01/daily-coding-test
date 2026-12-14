@@ -8,13 +8,16 @@ src/
 ├── algorithems/         # 여러 문제에서 재사용하는 알고리즘 (예: Gcd)
 └── utils/               # 풀이와 무관한 공용 코드
     ├── TestCase.java    # 입력 / 기대값 한 쌍
-    └── TestRunner.java  # 테스트 실행 + 결과 출력 자동화
+    ├── TestRunner.java  # 테스트 실행 + 결과 출력 자동화
+    └── BojRunner.java   # 표준 입출력(BOJ) 풀이용 러너
 ```
 
 ## 파일 형식
 - 파일명(= 클래스명)은 `D{dd}_{ProblemName}` — 날짜가 앞이라 폴더 안에서 날짜순으로 정렬된다.
     - 예: `src/y2026/m08/D10_GreatestCommonDivisorOfStrings.java`
 - 클래스 위 javadoc 에 문제 링크를 남긴다. (`link: https://leetcode.com/problems/...`)
+- BOJ 문제는 표준 입출력을 쓰므로, 제출용 `Main` 을 중첩 클래스로 두고 `BojRunner.run(제목, Main::main, 테스트케이스...)` 로 검사한다.
+  제출할 때는 `java.*` import 와 `Main` 클래스만 복사하고 `static class` 를 `public class` 로 바꾼다.
 - `main` 에서는 `TestRunner.run(제목, 풀이, 테스트케이스...)` 만 호출한다. 정답 여부 비교와 출력은 러너가 처리한다.
 
 ```java

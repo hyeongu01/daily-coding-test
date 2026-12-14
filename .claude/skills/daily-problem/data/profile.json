@@ -65,7 +65,8 @@
     "src/y2026/m12/D09_SpiralMatrix.java",
     "src/y2026/m12/D11_MakeBiggestNumber.java",
     "src/y2026/m12/D11_RemoveDuplicateLetters.java",
-    "src/y2026/m12/D12_JewelryShopping.java"
+    "src/y2026/m12/D12_JewelryShopping.java",
+    "src/y2026/m12/D14_Parentheses.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1478,6 +1479,29 @@
           "note": "Lv3, 약 40분. 왼쪽 중복 제거 방식 슬라이딩 윈도우로 자력 해결"
         }
       ]
+    },
+    "boj:9012": {
+      "id": "boj:9012",
+      "platform": "boj",
+      "title": "Parentheses",
+      "url": "https://www.acmicpc.net/problem/9012",
+      "tags": [
+        "stack",
+        "string"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-14",
+      "last_date": "2026-12-14",
+      "file": "src/y2026/m12/D14_Parentheses.java",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "result": "solved",
+          "minutes": 10,
+          "note": "첫 BOJ, 입력 처리 직접 작성"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1694,14 +1718,26 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:9012",
+      "title": "괄호",
+      "date": "2026-12-14",
+      "reason": "커리큘럼 첫 단계, 첫 BOJ 라 입력이 단순한 문제로 시작",
+      "tags": [
+        "stack",
+        "string"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 14,
+      "solved": 15,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-11"
+      "last_date": "2026-12-14"
     },
     "hash-map": {
       "solved": 11,
@@ -1752,10 +1788,10 @@
       "last_date": "2026-11-24"
     },
     "stack": {
-      "solved": 11,
+      "solved": 12,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-11"
+      "last_date": "2026-12-14"
     },
     "monotonic-stack": {
       "solved": 6,
@@ -1824,6 +1860,6 @@
       "last_date": "2026-11-28"
     }
   },
-  "updated_at": "2026-12-14T10:17:27",
+  "updated_at": "2026-12-14T11:14:06",
   "retagged": true
 }

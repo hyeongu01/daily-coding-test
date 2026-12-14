@@ -108,6 +108,9 @@ def parse_link(text):
     m = re.search(r"https?://school\.programmers\.co\.kr/learn/courses/\d+/lessons/(\d+)", text)
     if m:
         return "programmers", m.group(1), m.group(0)
+    m = re.search(r"https?://(?:www\.)?(?:acmicpc\.net/problem|boj\.kr)/(\d+)", text)
+    if m:
+        return "boj", m.group(1), m.group(0)
     return None, None, None
 
 
@@ -381,7 +384,7 @@ def cmd_brief(a):
         "pending_recommendations": [r for r in p["recommendations"] if r["outcome"] is None][-3:],
         "exclude_ids": exclude,
         "platform_counts": {pl: sum(1 for e in probs if e["platform"] == pl)
-                            for pl in ("leetcode", "programmers")},
+                            for pl in ("leetcode", "programmers", "boj")},
         "difficulty_counts": {d: sum(1 for e in probs if e["difficulty"] == d)
                               for d in ("easy", "medium", "hard")},
         "known_tags": sorted(p["topics"]),
@@ -402,7 +405,7 @@ def main():
     r = sp.add_parser("record")
     r.add_argument("--result", required=True, choices=["solved", "gave_up", "solving", "skipped"])
     r.add_argument("--id")
-    r.add_argument("--platform", choices=["leetcode", "programmers"])
+    r.add_argument("--platform", choices=["leetcode", "programmers", "boj"])
     r.add_argument("--slug")
     r.add_argument("--title")
     r.add_argument("--url")
