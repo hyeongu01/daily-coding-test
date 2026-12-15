@@ -98,6 +98,8 @@ public class D15_MazeExploration {
             int targetX = m - 1;
             int targetY = n - 1;
             int[][] visitMap = new int[n][m];
+            int[] dx = {-1, 1, 0, 0};
+            int[] dy = {0, 0, -1, 1};
 
             queue.addLast(new Node(1, 0, 0));
             visitMap[0][0] = 1;
@@ -109,22 +111,15 @@ public class D15_MazeExploration {
                     result = node.count;
                     break;
                 }
-                // 사방을 다 파악함
-                if (node.x - 1 >= 0 && matrix[node.y][node.x - 1] == 1 && visitMap[node.y][node.x - 1] != 1) {
-                    queue.addLast(new Node(node.count + 1, node.x - 1, node.y));
-                    visitMap[node.y][node.x - 1] = 1;
-                }
-                if (node.x + 1 < m && matrix[node.y][node.x + 1] == 1 && visitMap[node.y][node.x + 1] != 1) {
-                    queue.addLast(new Node(node.count + 1, node.x + 1, node.y));
-                    visitMap[node.y][node.x + 1] = 1;
-                }
-                if (node.y - 1 >= 0 && matrix[node.y - 1][node.x] == 1 && visitMap[node.y - 1][node.x] != 1) {
-                    queue.addLast(new Node(node.count + 1, node.x, node.y - 1));
-                    visitMap[node.y - 1][node.x] = 1;
-                }
-                if (node.y + 1 < n && matrix[node.y + 1][node.x] == 1 && visitMap[node.y + 1][node.x] != 1) {
-                    queue.addLast(new Node(node.count + 1, node.x, node.y + 1));
-                    visitMap[node.y + 1][node.x] = 1;
+
+                for (int i = 0; i < 4; i++) {
+                    int x = node.x + dx[i];
+                    int y = node.y + dy[i];
+
+                    if (x >= 0 && x < m && y >= 0 && y < n && matrix[y][x] == 1 && visitMap[y][x] == 0) {
+                        queue.addLast(new Node(node.count + 1, x, y));
+                        visitMap[y][x] = 1;
+                    }
                 }
             }
             return result;
