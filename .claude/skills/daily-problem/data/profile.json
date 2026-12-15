@@ -68,7 +68,8 @@
     "src/y2026/m12/D12_JewelryShopping.java",
     "src/y2026/m12/D14_Parentheses.java",
     "src/y2026/m12/D14_PrinterQueue.java",
-    "src/y2026/m12/D15_TargetNumber.java"
+    "src/y2026/m12/D15_TargetNumber.java",
+    "src/y2026/m12/D15_MazeExploration.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1555,6 +1556,30 @@
           "note": "비트마스크로 자력 해결 후 DFS 재귀(반환값으로 개수 합산)로도 다시 풂"
         }
       ]
+    },
+    "boj:2178": {
+      "id": "boj:2178",
+      "platform": "boj",
+      "title": "Maze Exploration",
+      "url": "https://www.acmicpc.net/problem/2178",
+      "tags": [
+        "graph",
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "file": "src/y2026/m12/D15_MazeExploration.java",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "result": "solved",
+          "minutes": 30,
+          "note": "첫 격자 BFS, 30분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1808,6 +1833,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:2178",
+      "title": "미로 탐색",
+      "date": "2026-12-15",
+      "reason": "커리큘럼 현재 단계(★★★), 어제·오늘 흐름의 다음 단계, BOJ 비중 보강",
+      "tags": [
+        "graph",
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1896,10 +1934,10 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-09"
+      "last_date": "2026-12-15"
     },
     "linked-list": {
       "solved": 5,
@@ -1942,8 +1980,20 @@
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-15"
+    },
+    "graph": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-15"
+    },
+    "bfs": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-15"
     }
   },
-  "updated_at": "2026-12-15T11:14:34",
+  "updated_at": "2026-12-15T21:05:04",
   "retagged": true
 }
