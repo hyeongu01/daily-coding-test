@@ -67,7 +67,8 @@
     "src/y2026/m12/D11_RemoveDuplicateLetters.java",
     "src/y2026/m12/D12_JewelryShopping.java",
     "src/y2026/m12/D14_Parentheses.java",
-    "src/y2026/m12/D14_PrinterQueue.java"
+    "src/y2026/m12/D14_PrinterQueue.java",
+    "src/y2026/m12/D15_TargetNumber.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1530,6 +1531,30 @@
           "result": "solved"
         }
       ]
+    },
+    "programmers:43165": {
+      "id": "programmers:43165",
+      "platform": "programmers",
+      "title": "Target Number",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43165",
+      "tags": [
+        "brute-force",
+        "bit-manipulation",
+        "recursion"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-15",
+      "last_date": "2026-12-15",
+      "file": "src/y2026/m12/D15_TargetNumber.java",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "result": "solved",
+          "minutes": 20,
+          "note": "비트마스크로 자력 해결 후 DFS 재귀(반환값으로 개수 합산)로도 다시 풂"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1770,6 +1795,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:43165",
+      "title": "타겟 넘버",
+      "date": "2026-12-15",
+      "reason": "커리큘럼 다음 단계 진입, 약점 주제 보강(17일 경과), BOJ 연속 후 프로그래머스로 번갈아",
+      "tags": [
+        "graph",
+        "recursion",
+        "brute-force"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1870,10 +1908,10 @@
       "last_date": "2026-11-25"
     },
     "recursion": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-18"
+      "last_date": "2026-12-15"
     },
     "queue": {
       "solved": 4,
@@ -1894,12 +1932,18 @@
       "last_date": "2026-12-11"
     },
     "brute-force": {
+      "solved": 2,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-15"
+    },
+    "bit-manipulation": {
       "solved": 1,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-28"
+      "last_date": "2026-12-15"
     }
   },
-  "updated_at": "2026-12-14T12:28:12",
+  "updated_at": "2026-12-15T11:14:34",
   "retagged": true
 }
