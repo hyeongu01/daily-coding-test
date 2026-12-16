@@ -70,7 +70,8 @@
     "src/y2026/m12/D14_PrinterQueue.java",
     "src/y2026/m12/D15_TargetNumber.java",
     "src/y2026/m12/D15_MazeExploration.java",
-    "src/y2026/m12/D16_ComplexNumbering.java"
+    "src/y2026/m12/D16_ComplexNumbering.java",
+    "src/y2026/m12/D16_Network.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1605,6 +1606,29 @@
           "note": "BOJ 정답 확인용 예시 통과. 스택 DFS + 방문 시 0 처리, 40분"
         }
       ]
+    },
+    "programmers:43162": {
+      "id": "programmers:43162",
+      "platform": "programmers",
+      "title": "Network",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43162",
+      "tags": [
+        "graph",
+        "dfs",
+        "bfs"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-16",
+      "file": "src/y2026/m12/D16_Network.java",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "solved",
+          "minutes": 20
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1884,6 +1908,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:43162",
+      "title": "네트워크",
+      "date": "2026-12-16",
+      "reason": "커리큘럼 현재 단계, 최근 푼 문제의 다음 단계",
+      "tags": [
+        "graph",
+        "dfs",
+        "bfs"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2020,18 +2057,24 @@
       "last_date": "2026-12-15"
     },
     "graph": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-16"
     },
     "bfs": {
-      "solved": 2,
+      "solved": 3,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-16"
+    },
+    "dfs": {
+      "solved": 1,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-16T09:52:43",
+  "updated_at": "2026-12-16T11:57:47",
   "retagged": true
 }
