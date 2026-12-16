@@ -69,7 +69,8 @@
     "src/y2026/m12/D14_Parentheses.java",
     "src/y2026/m12/D14_PrinterQueue.java",
     "src/y2026/m12/D15_TargetNumber.java",
-    "src/y2026/m12/D15_MazeExploration.java"
+    "src/y2026/m12/D15_MazeExploration.java",
+    "src/y2026/m12/D16_ComplexNumbering.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1580,6 +1581,30 @@
           "note": "첫 격자 BFS, 30분"
         }
       ]
+    },
+    "boj:2667": {
+      "id": "boj:2667",
+      "platform": "boj",
+      "title": "Complex Numbering",
+      "url": "https://www.acmicpc.net/problem/2667",
+      "tags": [
+        "graph",
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-16",
+      "file": "src/y2026/m12/D16_ComplexNumbering.java",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "solved",
+          "minutes": 40,
+          "note": "BOJ 정답 확인용 예시 통과. 스택 DFS + 방문 시 0 처리, 40분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1846,6 +1871,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:2667",
+      "title": "단지번호붙이기",
+      "date": "2026-12-16",
+      "reason": "커리큘럼 현재 단계(★★★), 어제 30분 걸린 유형을 같은 난이도에서 익히기",
+      "tags": [
+        "graph",
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -1934,10 +1972,10 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-16"
     },
     "linked-list": {
       "solved": 5,
@@ -1982,18 +2020,18 @@
       "last_date": "2026-12-15"
     },
     "graph": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-16"
     },
     "bfs": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-15T21:05:04",
+  "updated_at": "2026-12-16T09:52:43",
   "retagged": true
 }
