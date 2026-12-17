@@ -71,7 +71,9 @@
     "src/y2026/m12/D15_TargetNumber.java",
     "src/y2026/m12/D15_MazeExploration.java",
     "src/y2026/m12/D16_ComplexNumbering.java",
-    "src/y2026/m12/D16_Network.java"
+    "src/y2026/m12/D16_Network.java",
+    "src/y2026/m12/D16_ParkWalk.java",
+    "src/y2026/m12/D16_PrivacyExpiry.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1629,6 +1631,55 @@
           "minutes": 20
         }
       ]
+    },
+    "programmers:172928": {
+      "id": "programmers:172928",
+      "platform": "programmers",
+      "title": "Park Walk",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/172928",
+      "tags": [
+        "matrix",
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-16",
+      "file": "src/y2026/m12/D16_ParkWalk.java",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "solved",
+          "minutes": 30
+        }
+      ]
+    },
+    "programmers:150370": {
+      "id": "programmers:150370",
+      "platform": "programmers",
+      "title": "Privacy Expiry",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/150370",
+      "tags": [
+        "string",
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-17",
+      "file": "src/y2026/m12/D16_PrivacyExpiry.java",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "result": "solved"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "solved",
+          "minutes": 30,
+          "note": "예시 2/2 통과. 1달=28일 날짜 올림 정확"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1921,14 +1972,157 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:340213",
+      "title": "동영상 재생기",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "simulation",
+        "string"
+      ],
+      "difficulty": "easy",
+      "outcome": null
+    },
+    {
+      "id": "programmers:250137",
+      "title": "붕대 감기",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "outcome": null
+    },
+    {
+      "id": "programmers:1844",
+      "title": "게임 맵 최단거리",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "bfs",
+        "graph",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:250136",
+      "title": "석유 시추",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:340212",
+      "title": "퍼즐 게임 챌린지",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "binary-search"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:340211",
+      "title": "충돌위험 찾기",
+      "date": "2026-12-16",
+      "reason": "PCCP 대비 (2026-12-20)",
+      "tags": [
+        "simulation",
+        "hash-map"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:172928",
+      "title": "공원 산책",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "simulation",
+        "matrix"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
+    },
+    {
+      "id": "programmers:150370",
+      "title": "개인정보 수집 유효기간",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "string",
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
+    },
+    {
+      "id": "programmers:92341",
+      "title": "주차 요금 계산",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "hash-map",
+        "simulation",
+        "sorting"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:159993",
+      "title": "미로 탈출",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:169199",
+      "title": "리코쳇 로봇",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "bfs",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "outcome": null
+    },
+    {
+      "id": "programmers:43238",
+      "title": "입국심사",
+      "date": "2026-12-16",
+      "reason": "PCCP 3단계 대비 연습문제",
+      "tags": [
+        "binary-search"
+      ],
+      "difficulty": "medium",
+      "outcome": null
     }
   ],
   "topics": {
     "string": {
-      "solved": 15,
+      "solved": 16,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-17"
     },
     "hash-map": {
       "solved": 11,
@@ -1991,10 +2185,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 5,
+      "solved": 7,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-17"
     },
     "heap": {
       "solved": 4,
@@ -2009,7 +2203,7 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-16"
@@ -2075,6 +2269,6 @@
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-16T11:57:47",
+  "updated_at": "2026-12-17T09:51:34",
   "retagged": true
 }
