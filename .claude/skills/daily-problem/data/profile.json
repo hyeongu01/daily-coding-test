@@ -73,7 +73,8 @@
     "src/y2026/m12/D16_ComplexNumbering.java",
     "src/y2026/m12/D16_Network.java",
     "src/y2026/m12/D16_ParkWalk.java",
-    "src/y2026/m12/D16_PrivacyExpiry.java"
+    "src/y2026/m12/D16_PrivacyExpiry.java",
+    "src/y2026/m12/D17_VideoPlayer.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1680,6 +1681,28 @@
           "note": "예시 2/2 통과. 1달=28일 날짜 올림 정확"
         }
       ]
+    },
+    "programmers:340213": {
+      "id": "programmers:340213",
+      "platform": "programmers",
+      "title": "Video Player",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340213",
+      "tags": [
+        "string",
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-17",
+      "last_date": "2026-12-17",
+      "file": "src/y2026/m12/D17_VideoPlayer.java",
+      "history": [
+        {
+          "date": "2026-12-17",
+          "result": "solved",
+          "minutes": 20
+        }
+      ]
     }
   },
   "recommendations": [
@@ -1983,7 +2006,7 @@
         "string"
       ],
       "difficulty": "easy",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:250137",
@@ -2119,7 +2142,7 @@
   ],
   "topics": {
     "string": {
-      "solved": 16,
+      "solved": 17,
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-17"
@@ -2185,7 +2208,7 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 7,
+      "solved": 8,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-17"
@@ -2269,6 +2292,6 @@
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-17T09:51:34",
+  "updated_at": "2026-12-17T11:31:46",
   "retagged": true
 }
