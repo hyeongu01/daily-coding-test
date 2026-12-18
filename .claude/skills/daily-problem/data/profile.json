@@ -74,7 +74,8 @@
     "src/y2026/m12/D16_Network.java",
     "src/y2026/m12/D16_ParkWalk.java",
     "src/y2026/m12/D16_PrivacyExpiry.java",
-    "src/y2026/m12/D17_VideoPlayer.java"
+    "src/y2026/m12/D17_VideoPlayer.java",
+    "src/y2026/m12/D18_OilDrilling.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1703,6 +1704,29 @@
           "minutes": 20
         }
       ]
+    },
+    "programmers:250136": {
+      "id": "programmers:250136",
+      "platform": "programmers",
+      "title": "Oil Drilling",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250136",
+      "tags": [
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "file": "src/y2026/m12/D18_OilDrilling.java",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "result": "solved",
+          "minutes": 45,
+          "note": "재귀 DFS 40분, ArrayDeque 스택 전환 5분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2042,7 +2066,7 @@
         "matrix"
       ],
       "difficulty": "medium",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:340212",
@@ -2226,10 +2250,10 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 6,
+      "solved": 7,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-16"
+      "last_date": "2026-12-18"
     },
     "linked-list": {
       "solved": 5,
@@ -2280,10 +2304,10 @@
       "last_date": "2026-12-16"
     },
     "bfs": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-16"
+      "last_date": "2026-12-18"
     },
     "dfs": {
       "solved": 1,
@@ -2292,6 +2316,6 @@
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-17T11:31:46",
+  "updated_at": "2026-12-18T13:00:02",
   "retagged": true
 }
