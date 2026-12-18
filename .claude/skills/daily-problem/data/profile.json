@@ -75,7 +75,8 @@
     "src/y2026/m12/D16_ParkWalk.java",
     "src/y2026/m12/D16_PrivacyExpiry.java",
     "src/y2026/m12/D17_VideoPlayer.java",
-    "src/y2026/m12/D18_OilDrilling.java"
+    "src/y2026/m12/D18_OilDrilling.java",
+    "src/y2026/m12/D18_Bandage.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1727,6 +1728,27 @@
           "note": "재귀 DFS 40분, ArrayDeque 스택 전환 5분"
         }
       ]
+    },
+    "programmers:250137": {
+      "id": "programmers:250137",
+      "platform": "programmers",
+      "title": "Bandage",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/250137",
+      "tags": [
+        "simulation"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "file": "src/y2026/m12/D18_Bandage.java",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "result": "solved",
+          "minutes": 15
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2041,7 +2063,7 @@
         "simulation"
       ],
       "difficulty": "easy",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:1844",
@@ -2232,10 +2254,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 8,
+      "solved": 9,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-17"
+      "last_date": "2026-12-18"
     },
     "heap": {
       "solved": 4,
@@ -2316,6 +2338,6 @@
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-18T13:00:02",
+  "updated_at": "2026-12-18T13:58:38",
   "retagged": true
 }
