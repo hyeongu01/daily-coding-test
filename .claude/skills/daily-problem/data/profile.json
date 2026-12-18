@@ -76,7 +76,8 @@
     "src/y2026/m12/D16_PrivacyExpiry.java",
     "src/y2026/m12/D17_VideoPlayer.java",
     "src/y2026/m12/D18_OilDrilling.java",
-    "src/y2026/m12/D18_Bandage.java"
+    "src/y2026/m12/D18_Bandage.java",
+    "src/y2026/m12/D19_MazeEscape.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1749,6 +1750,29 @@
           "minutes": 15
         }
       ]
+    },
+    "programmers:159993": {
+      "id": "programmers:159993",
+      "platform": "programmers",
+      "title": "Maze Escape",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/159993",
+      "tags": [
+        "bfs",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "file": "src/y2026/m12/D19_MazeEscape.java",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "result": "solved",
+          "minutes": 33,
+          "note": "추정 시간(파일 이름 변경~마지막 저장). BFS 2회 분할"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2160,7 +2184,7 @@
         "matrix"
       ],
       "difficulty": "medium",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:169199",
@@ -2272,10 +2296,10 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 7,
+      "solved": 8,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-18"
+      "last_date": "2026-12-19"
     },
     "linked-list": {
       "solved": 5,
@@ -2326,10 +2350,10 @@
       "last_date": "2026-12-16"
     },
     "bfs": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-18"
+      "last_date": "2026-12-19"
     },
     "dfs": {
       "solved": 1,
@@ -2338,6 +2362,6 @@
       "last_date": "2026-12-16"
     }
   },
-  "updated_at": "2026-12-18T13:58:38",
+  "updated_at": "2026-12-19T00:59:40",
   "retagged": true
 }
