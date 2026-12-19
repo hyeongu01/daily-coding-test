@@ -77,7 +77,8 @@
     "src/y2026/m12/D17_VideoPlayer.java",
     "src/y2026/m12/D18_OilDrilling.java",
     "src/y2026/m12/D18_Bandage.java",
-    "src/y2026/m12/D19_MazeEscape.java"
+    "src/y2026/m12/D19_MazeEscape.java",
+    "src/y2026/m12/D19_PuzzleChallenge.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1773,6 +1774,29 @@
           "note": "추정 시간(파일 이름 변경~마지막 저장). BFS 2회 분할"
         }
       ]
+    },
+    "programmers:340212": {
+      "id": "programmers:340212",
+      "platform": "programmers",
+      "title": "Puzzle Challenge",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340212",
+      "tags": [
+        "binary-search",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "file": "src/y2026/m12/D19_PuzzleChallenge.java",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "result": "solved",
+          "minutes": 57,
+          "note": "추정 시간(파일 이름 변경~마지막 저장). 이분탐색 대신 기울기 누적 스윕으로 풂"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2123,7 +2147,7 @@
         "binary-search"
       ],
       "difficulty": "medium",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:340211",
@@ -2296,7 +2320,7 @@
       "last_date": "2026-11-26"
     },
     "matrix": {
-      "solved": 8,
+      "solved": 9,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-19"
@@ -2360,8 +2384,14 @@
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-16"
+    },
+    "binary-search": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-19"
     }
   },
-  "updated_at": "2026-12-19T00:59:40",
+  "updated_at": "2026-12-19T10:12:29",
   "retagged": true
 }
