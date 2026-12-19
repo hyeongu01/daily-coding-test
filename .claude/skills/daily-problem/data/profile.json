@@ -78,7 +78,8 @@
     "src/y2026/m12/D18_OilDrilling.java",
     "src/y2026/m12/D18_Bandage.java",
     "src/y2026/m12/D19_MazeEscape.java",
-    "src/y2026/m12/D19_PuzzleChallenge.java"
+    "src/y2026/m12/D19_PuzzleChallenge.java",
+    "src/y2026/m12/D19_CollisionRisk.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1797,6 +1798,28 @@
           "note": "추정 시간(파일 이름 변경~마지막 저장). 이분탐색 대신 기울기 누적 스윕으로 풂"
         }
       ]
+    },
+    "programmers:340211": {
+      "id": "programmers:340211",
+      "platform": "programmers",
+      "title": "Collision Risk",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/340211",
+      "tags": [
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-19",
+      "last_date": "2026-12-19",
+      "file": "src/y2026/m12/D19_CollisionRisk.java",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "result": "solved",
+          "minutes": 50,
+          "note": "PCCP 3번 실전 연습, 목표 45분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2159,7 +2182,7 @@
         "hash-map"
       ],
       "difficulty": "medium",
-      "outcome": null
+      "outcome": "solved"
     },
     {
       "id": "programmers:172928",
@@ -2302,10 +2325,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 9,
+      "solved": 10,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-18"
+      "last_date": "2026-12-19"
     },
     "heap": {
       "solved": 4,
@@ -2392,6 +2415,6 @@
       "last_date": "2026-12-19"
     }
   },
-  "updated_at": "2026-12-19T10:12:29",
+  "updated_at": "2026-12-19T17:21:48",
   "retagged": true
 }
