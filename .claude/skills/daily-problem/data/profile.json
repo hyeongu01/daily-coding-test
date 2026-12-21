@@ -80,7 +80,8 @@
     "src/y2026/m12/D19_MazeEscape.java",
     "src/y2026/m12/D19_PuzzleChallenge.java",
     "src/y2026/m12/D19_CollisionRisk.java",
-    "src/y2026/m12/D21_NAndM1.java"
+    "src/y2026/m12/D21_NAndM1.java",
+    "src/y2026/m12/D21_DfsAndBfs.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1846,6 +1847,40 @@
           "note": "재귀+리스트 복사, contains 로 방문 체크"
         }
       ]
+    },
+    "boj:1260": {
+      "id": "boj:1260",
+      "platform": "boj",
+      "title": "DFS와 BFS",
+      "url": "https://www.acmicpc.net/problem/1260",
+      "tags": [
+        "bfs",
+        "dfs",
+        "graph",
+        "graph-traversal",
+        "sorting"
+      ],
+      "difficulty": "medium",
+      "status": "gave_up",
+      "first_date": "2026-12-21",
+      "last_date": "2026-12-21",
+      "file": "src/y2026/m12/D21_DfsAndBfs.java",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "result": "gave_up",
+          "note": "검색 참고, 1시간 초과 후 풀이"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "solved"
+        },
+        {
+          "date": "2026-12-21",
+          "result": "gave_up",
+          "note": "검색 참고, 1시간 초과 후 풀이"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2245,6 +2280,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:1260",
+      "title": "DFS와 BFS",
+      "date": "2026-12-21",
+      "reason": "BOJ 기록이 적고 BFS/DFS 단계의 첫 문제",
+      "tags": [
+        "dfs",
+        "bfs",
+        "graph"
+      ],
+      "difficulty": "medium",
+      "outcome": "gave_up"
     }
   ],
   "topics": {
@@ -2328,9 +2376,9 @@
     },
     "sorting": {
       "solved": 3,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-11-26"
+      "last_date": "2026-12-21"
     },
     "matrix": {
       "solved": 9,
@@ -2382,19 +2430,19 @@
     },
     "graph": {
       "solved": 3,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-16"
+      "last_date": "2026-12-21"
     },
     "bfs": {
       "solved": 5,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-19"
+      "last_date": "2026-12-21"
     },
     "dfs": {
       "solved": 2,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-21"
     },
@@ -2412,11 +2460,11 @@
     },
     "graph-traversal": {
       "solved": 1,
-      "gave_up": 0,
+      "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-21"
     }
   },
-  "updated_at": "2026-12-21T11:53:20",
+  "updated_at": "2026-12-21T18:19:33",
   "retagged": true
 }
