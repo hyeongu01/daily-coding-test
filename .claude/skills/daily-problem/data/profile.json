@@ -81,7 +81,8 @@
     "src/y2026/m12/D19_PuzzleChallenge.java",
     "src/y2026/m12/D19_CollisionRisk.java",
     "src/y2026/m12/D21_NAndM1.java",
-    "src/y2026/m12/D21_DfsAndBfs.java"
+    "src/y2026/m12/D21_DfsAndBfs.java",
+    "src/y2026/m12/D22_OrganicCabbage.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1881,6 +1882,31 @@
           "note": "검색 참고, 1시간 초과 후 풀이"
         }
       ]
+    },
+    "boj:1012": {
+      "id": "boj:1012",
+      "platform": "boj",
+      "title": "Organic Cabbage",
+      "url": "https://www.acmicpc.net/problem/1012",
+      "tags": [
+        "dfs",
+        "graph-traversal",
+        "matrix",
+        "recursion"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-22",
+      "last_date": "2026-12-22",
+      "file": "src/y2026/m12/D22_OrganicCabbage.java",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "result": "solved",
+          "minutes": 23,
+          "note": "재귀 DFS + 방문 시 0 처리, 약 23분 (파일 생성~완료 추정)"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2293,6 +2319,20 @@
       ],
       "difficulty": "medium",
       "outcome": "gave_up"
+    },
+    {
+      "id": "boj:1012",
+      "title": "유기농 배추",
+      "date": "2026-12-22",
+      "reason": "커리큘럼 ★★★ BFS/DFS 단계, 전날 1260 포기 후 익숙한 형태로 다지기",
+      "tags": [
+        "dfs",
+        "bfs",
+        "matrix",
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2381,10 +2421,10 @@
       "last_date": "2026-12-21"
     },
     "matrix": {
-      "solved": 9,
+      "solved": 10,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-19"
+      "last_date": "2026-12-22"
     },
     "linked-list": {
       "solved": 5,
@@ -2393,10 +2433,10 @@
       "last_date": "2026-11-25"
     },
     "recursion": {
-      "solved": 7,
+      "solved": 8,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "queue": {
       "solved": 4,
@@ -2441,10 +2481,10 @@
       "last_date": "2026-12-21"
     },
     "dfs": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "binary-search": {
       "solved": 1,
@@ -2459,12 +2499,12 @@
       "last_date": "2026-12-21"
     },
     "graph-traversal": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-21T18:19:33",
+  "updated_at": "2026-12-22T00:39:47",
   "retagged": true
 }
