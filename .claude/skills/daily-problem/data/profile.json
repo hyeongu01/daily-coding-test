@@ -84,7 +84,8 @@
     "src/y2026/m12/D21_DfsAndBfs.java",
     "src/y2026/m12/D22_OrganicCabbage.java",
     "src/y2026/m12/D22_Tomato.java",
-    "src/y2026/m12/D22_GameMapShortestPath.java"
+    "src/y2026/m12/D22_GameMapShortestPath.java",
+    "src/y2026/m12/D22_NAndM2.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1960,6 +1961,30 @@
           "note": "바로 통과. 시간은 파일 생성~저장 시각 추정"
         }
       ]
+    },
+    "boj:15650": {
+      "id": "boj:15650",
+      "platform": "boj",
+      "title": "N And M 2",
+      "url": "https://www.acmicpc.net/problem/15650",
+      "tags": [
+        "stack",
+        "graph-traversal",
+        "backtracking"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-22",
+      "last_date": "2026-12-22",
+      "file": "src/y2026/m12/D22_NAndM2.java",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "result": "solved",
+          "minutes": 19,
+          "note": "추정 시간. 스택 DFS. getLast()로 Java 15 컴파일 불가"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2412,6 +2437,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:15650",
+      "title": "N과 M (2)",
+      "date": "2026-12-22",
+      "reason": "N과 M (1) 리뷰에서 다음 시도로 정한 문제, BFS 3문제 뒤 흐름 전환",
+      "tags": [
+        "backtracking",
+        "dfs",
+        "recursion"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2470,10 +2508,10 @@
       "last_date": "2026-11-24"
     },
     "stack": {
-      "solved": 12,
+      "solved": 13,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-22"
     },
     "monotonic-stack": {
       "solved": 6,
@@ -2572,18 +2610,18 @@
       "last_date": "2026-12-19"
     },
     "backtracking": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "graph-traversal": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-22T11:47:09",
+  "updated_at": "2026-12-22T16:14:09",
   "retagged": true
 }
