@@ -1907,6 +1907,26 @@
           "note": "재귀 DFS + 방문 시 0 처리, 약 23분 (파일 생성~완료 추정)"
         }
       ]
+    },
+    "boj:7576": {
+      "id": "boj:7576",
+      "platform": "boj",
+      "title": "boj:7576",
+      "url": null,
+      "tags": [],
+      "difficulty": null,
+      "status": "solved",
+      "first_date": "2026-12-22",
+      "last_date": "2026-12-22",
+      "file": null,
+      "history": [
+        {
+          "date": "2026-12-22",
+          "result": "solved",
+          "minutes": 45,
+          "note": "1차 시간초과, 2차 메모리초과(큐 중복 삽입), 3차 통과. 총 45분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2333,6 +2353,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:7576",
+      "title": "토마토",
+      "date": "2026-12-22",
+      "reason": "BFS 단계의 다음 문제(다중 시작점)",
+      "tags": [
+        "bfs",
+        "graph-traversal",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2505,6 +2538,6 @@
       "last_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-22T00:39:47",
+  "updated_at": "2026-12-22T09:45:01",
   "retagged": true
 }
