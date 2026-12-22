@@ -82,7 +82,9 @@
     "src/y2026/m12/D19_CollisionRisk.java",
     "src/y2026/m12/D21_NAndM1.java",
     "src/y2026/m12/D21_DfsAndBfs.java",
-    "src/y2026/m12/D22_OrganicCabbage.java"
+    "src/y2026/m12/D22_OrganicCabbage.java",
+    "src/y2026/m12/D22_Tomato.java",
+    "src/y2026/m12/D22_GameMapShortestPath.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1913,18 +1915,49 @@
       "platform": "boj",
       "title": "boj:7576",
       "url": null,
-      "tags": [],
-      "difficulty": null,
+      "tags": [
+        "array",
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
       "status": "solved",
       "first_date": "2026-12-22",
       "last_date": "2026-12-22",
-      "file": null,
+      "file": "src/y2026/m12/D22_Tomato.java",
       "history": [
         {
           "date": "2026-12-22",
           "result": "solved",
           "minutes": 45,
           "note": "1차 TLE, 2차 MLE(큐 중복 삽입), 3차 통과. 단일 큐+rawCount 개선: split->StringTokenizer 로 570ms/105MB"
+        },
+        {
+          "date": "2026-12-22",
+          "result": "solved"
+        }
+      ]
+    },
+    "programmers:1844": {
+      "id": "programmers:1844",
+      "platform": "programmers",
+      "title": "Game Map Shortest Path",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/1844",
+      "tags": [
+        "bfs",
+        "graph-traversal",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-22",
+      "last_date": "2026-12-22",
+      "file": "src/y2026/m12/D22_GameMapShortestPath.java",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "result": "solved",
+          "minutes": 24,
+          "note": "바로 통과. 시간은 파일 생성~저장 시각 추정"
         }
       ]
     }
@@ -2366,6 +2399,19 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:1844",
+      "title": "게임 맵 최단거리",
+      "date": "2026-12-22",
+      "reason": "BFS 단계, 토마토 다음으로 프로그래머스형 최단거리",
+      "tags": [
+        "bfs",
+        "graph-traversal",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2400,10 +2446,10 @@
       "last_date": "2026-12-11"
     },
     "array": {
-      "solved": 29,
+      "solved": 30,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-26"
+      "last_date": "2026-12-22"
     },
     "two-pointers": {
       "solved": 10,
@@ -2454,7 +2500,7 @@
       "last_date": "2026-12-21"
     },
     "matrix": {
-      "solved": 10,
+      "solved": 11,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-22"
@@ -2508,10 +2554,10 @@
       "last_date": "2026-12-21"
     },
     "bfs": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "dfs": {
       "solved": 3,
@@ -2532,12 +2578,12 @@
       "last_date": "2026-12-21"
     },
     "graph-traversal": {
-      "solved": 2,
+      "solved": 4,
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-22T11:17:44",
+  "updated_at": "2026-12-22T11:47:09",
   "retagged": true
 }
