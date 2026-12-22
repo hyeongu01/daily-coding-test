@@ -69,6 +69,53 @@ public class D22_Tomato {
                         0
                         """)
         );
+
+        BojRunner.run("[BOJ 7576] 토마토", Main2::main,
+                new TestCase<>("""
+                        6 4
+                        0 0 0 0 0 0
+                        0 0 0 0 0 0
+                        0 0 0 0 0 0
+                        0 0 0 0 0 1
+                        """, """
+                        8
+                        """),
+                new TestCase<>("""
+                        6 4
+                        0 -1 0 0 0 0
+                        -1 0 0 0 0 0
+                        0 0 0 0 0 0
+                        0 0 0 0 0 1
+                        """, """
+                        -1
+                        """),
+                new TestCase<>("""
+                        6 4
+                        1 -1 0 0 0 0
+                        0 -1 0 0 0 0
+                        0 0 0 0 -1 0
+                        0 0 0 0 -1 1
+                        """, """
+                        6
+                        """),
+                new TestCase<>("""
+                        5 5
+                        -1 1 0 0 0
+                        0 -1 -1 -1 0
+                        0 -1 -1 -1 0
+                        0 -1 -1 -1 0
+                        0 0 0 0 0
+                        """, """
+                        14
+                        """),
+                new TestCase<>("""
+                        2 2
+                        1 -1
+                        -1 1
+                        """, """
+                        0
+                        """)
+        );
     }
 
     // 제출: java.* import 와 Main 클래스만 복사하고 static class -> public class
@@ -128,6 +175,56 @@ public class D22_Tomato {
                 }
             }
             return true;
+        }
+    }
+
+    // 단일 큐 + 익지 않은 토마토 카운트 개선 풀이
+    static class Main2 {
+
+        static final int[] dx = {-1, 1, 0, 0};
+        static final int[] dy = {0, 0, -1, 1};
+
+        public static void main(String[] str) throws IOException {
+            BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+            String[] nAndM = br.readLine().split(" ");
+            int m = Integer.parseInt(nAndM[0]); // 가로
+            int n = Integer.parseInt(nAndM[1]); // 세로
+            int[][] boxMap = new int[n][m];
+            int rawCount = 0;
+            Deque<int[]> queue = new ArrayDeque<>(); // 방문하지 않은 익은 토마토
+            for (int i = 0; i < n; i++) {
+                StringTokenizer st = new StringTokenizer(br.readLine(), " ");
+                for (int j = 0; j < m; j++) {
+                    boxMap[i][j] = Integer.parseInt(st.nextToken());
+                    if (boxMap[i][j] == 0) rawCount++;
+                    else if (boxMap[i][j] == 1) queue.offer(new int[]{i, j});
+                }
+            }
+
+            int day = 0;
+            while (!queue.isEmpty() && rawCount > 0) {
+                // day 증가
+                day++;
+                // queue  개수 파악
+                int count = queue.size();
+                // count 만큼 큐에서 꺼내서 진행
+                for (int i = 0; i < count; i++) {
+                    int[] target = queue.poll();
+                    assert target != null;
+
+                    for (int k = 0; k < 4; k++) {
+                        int x = target[1] + dx[k];
+                        int y = target[0] + dy[k];
+
+                        if (x >= 0 && x < m && y >= 0 && y < n && boxMap[y][x] == 0) {
+                            boxMap[y][x] = 1;
+                            rawCount--;
+                            queue.offer(new int[]{y, x});
+                        }
+                    }
+                }
+            }
+            System.out.println(rawCount == 0 ? day : -1);
         }
     }
 }
