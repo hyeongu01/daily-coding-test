@@ -88,7 +88,8 @@
     "src/y2026/m12/D22_NAndM2.java",
     "src/y2026/m12/D23_NAndM4.java",
     "src/y2026/m12/D23_HideAndSeek.java",
-    "src/y2026/m12/D23_RobotVacuum.java"
+    "src/y2026/m12/D23_RobotVacuum.java",
+    "src/y2026/m12/D24_AC.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2057,6 +2058,35 @@
           "note": "시간은 파일 시각 기준 추정. 위아래 방향(dy) 버그는 지적받고 수정"
         }
       ]
+    },
+    "boj:5430": {
+      "id": "boj:5430",
+      "platform": "boj",
+      "title": "AC",
+      "url": "https://www.acmicpc.net/problem/5430",
+      "tags": [
+        "deque",
+        "monotonic-stack/deque",
+        "parsing",
+        "simulation",
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "file": "src/y2026/m12/D24_AC.java",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "solved",
+          "minutes": 30
+        },
+        {
+          "date": "2026-12-24",
+          "result": "solved"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2559,14 +2589,28 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:5430",
+      "title": "AC",
+      "date": "2026-12-24",
+      "reason": "최근 탐색·시뮬레이션만 연속, 커리큘럼 ★★★ 순서 처리 유형 중 남은 BOJ 문제, 골드5로 한 단계 위",
+      "tags": [
+        "deque",
+        "string",
+        "parsing",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 17,
+      "solved": 18,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-17"
+      "last_date": "2026-12-24"
     },
     "hash-map": {
       "solved": 11,
@@ -2629,10 +2673,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 11,
+      "solved": 12,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-23"
+      "last_date": "2026-12-24"
     },
     "heap": {
       "solved": 4,
@@ -2677,10 +2721,10 @@
       "last_date": "2026-11-18"
     },
     "monotonic-stack/deque": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-11"
+      "last_date": "2026-12-24"
     },
     "brute-force": {
       "solved": 2,
@@ -2729,8 +2773,20 @@
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-23"
+    },
+    "deque": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-24"
+    },
+    "parsing": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-23T18:08:25",
+  "updated_at": "2026-12-24T01:24:48",
   "retagged": true
 }
