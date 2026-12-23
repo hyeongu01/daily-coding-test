@@ -21,6 +21,11 @@ import java.util.*;
  * - 개선: M 개를 못 채우는 가지 쳐내기, isEmpty 검사 제거,
  *   StringBuilder 하나에 모아 마지막에 한 번 출력.
  * - 다음에 시도: N=200, M=199 에서도 바로 끝나게 가지치기.
+ * <p>
+ * 풀이 평가 (2026-12-23)
+ * - 총평: Main, Main2 모두 가지치기 적용. 두 출력이 일치하고
+ *   N=200, M=199 도 정상 종료.
+ * - 개선: 시작값 반복문도 n - m + 1 까지로 줄이기.
  */
 public class D22_NAndM2 {
 
@@ -76,7 +81,8 @@ public class D22_NAndM2 {
                     sb.append('\n');
                     continue;
                 }
-                for (int i = n; i > item.get(item.size() - 1); i--) { // List.getLast() 는 21버전부터 생김 -> List.get() 으로 변경
+                int max = n + (item.size() + 1) - m;
+                for (int i = max; i > item.get(item.size() - 1); i--) { // List.getLast() 는 21버전부터 생김 -> List.get() 으로 변경
                     List<Integer> newItem = new ArrayList<>(item);
                     newItem.add(i);
                     stack.push(newItem);
@@ -97,8 +103,6 @@ public class D22_NAndM2 {
             for (int i = 1; i <= n; i++) {
                 dfs(new ArrayDeque<>(List.of(i)), n, m);
             }
-
-
         }
 
         private static void dfs(Deque<Integer> stack, int n, int m) {
@@ -114,7 +118,8 @@ public class D22_NAndM2 {
             } else {
                 // stack 뒤에 넣을 수 있는것들 넣기
                 int lastNum = stack.peek();
-                for (int i = lastNum + 1; i <= n; i++) {
+                int max = n + (stack.size() + 1) - m;
+                for (int i = lastNum + 1; i <= max; i++) {
                     stack.push(i);
                     dfs(stack, n, m);
                     stack.pop();
