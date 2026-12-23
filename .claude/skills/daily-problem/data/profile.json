@@ -87,7 +87,8 @@
     "src/y2026/m12/D22_GameMapShortestPath.java",
     "src/y2026/m12/D22_NAndM2.java",
     "src/y2026/m12/D23_NAndM4.java",
-    "src/y2026/m12/D23_HideAndSeek.java"
+    "src/y2026/m12/D23_HideAndSeek.java",
+    "src/y2026/m12/D23_RobotVacuum.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2033,6 +2034,29 @@
           "minutes": 26
         }
       ]
+    },
+    "boj:14503": {
+      "id": "boj:14503",
+      "platform": "boj",
+      "title": "Robot Vacuum",
+      "url": "https://www.acmicpc.net/problem/14503",
+      "tags": [
+        "simulation",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "file": "src/y2026/m12/D23_RobotVacuum.java",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "solved",
+          "minutes": 60,
+          "note": "시간은 파일 시각 기준 추정. 위아래 방향(dy) 버그는 지적받고 수정"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2523,6 +2547,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:14503",
+      "title": "로봇 청소기",
+      "date": "2026-12-23",
+      "reason": "커리큘럼 ★★★ 현재 단계, 탐색 문제 뒤 흐름 전환",
+      "tags": [
+        "simulation",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2593,10 +2629,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 10,
+      "solved": 11,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-19"
+      "last_date": "2026-12-23"
     },
     "heap": {
       "solved": 4,
@@ -2611,10 +2647,10 @@
       "last_date": "2026-12-21"
     },
     "matrix": {
-      "solved": 11,
+      "solved": 12,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     },
     "linked-list": {
       "solved": 5,
@@ -2695,6 +2731,6 @@
       "last_date": "2026-12-23"
     }
   },
-  "updated_at": "2026-12-23T17:00:18",
+  "updated_at": "2026-12-23T18:08:25",
   "retagged": true
 }
