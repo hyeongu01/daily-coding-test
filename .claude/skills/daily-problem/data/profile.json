@@ -85,7 +85,8 @@
     "src/y2026/m12/D22_OrganicCabbage.java",
     "src/y2026/m12/D22_Tomato.java",
     "src/y2026/m12/D22_GameMapShortestPath.java",
-    "src/y2026/m12/D22_NAndM2.java"
+    "src/y2026/m12/D22_NAndM2.java",
+    "src/y2026/m12/D23_NAndM4.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -1985,6 +1986,30 @@
           "note": "추정 시간. 스택 DFS. getLast()로 Java 15 컴파일 불가"
         }
       ]
+    },
+    "boj:15652": {
+      "id": "boj:15652",
+      "platform": "boj",
+      "title": "N And M 4",
+      "url": "https://www.acmicpc.net/problem/15652",
+      "tags": [
+        "backtracking",
+        "dfs",
+        "recursion"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "file": "src/y2026/m12/D23_NAndM4.java",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "solved",
+          "minutes": 15,
+          "note": "명시적 스택 DFS, 15분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2450,6 +2475,19 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:15652",
+      "title": "N과 M (4)",
+      "date": "2026-12-23",
+      "reason": "커리큘럼 ★★★ 현재 단계의 다음 문제, 어제 리뷰에서 나온 출력 모으기 복습",
+      "tags": [
+        "backtracking",
+        "dfs",
+        "recursion"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2550,10 +2588,10 @@
       "last_date": "2026-11-25"
     },
     "recursion": {
-      "solved": 8,
+      "solved": 9,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     },
     "queue": {
       "solved": 4,
@@ -2598,10 +2636,10 @@
       "last_date": "2026-12-22"
     },
     "dfs": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     },
     "binary-search": {
       "solved": 1,
@@ -2610,10 +2648,10 @@
       "last_date": "2026-12-19"
     },
     "backtracking": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     },
     "graph-traversal": {
       "solved": 5,
@@ -2622,6 +2660,6 @@
       "last_date": "2026-12-22"
     }
   },
-  "updated_at": "2026-12-22T16:14:09",
+  "updated_at": "2026-12-23T09:11:58",
   "retagged": true
 }
