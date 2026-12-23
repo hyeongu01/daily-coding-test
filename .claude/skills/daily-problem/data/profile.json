@@ -86,7 +86,8 @@
     "src/y2026/m12/D22_Tomato.java",
     "src/y2026/m12/D22_GameMapShortestPath.java",
     "src/y2026/m12/D22_NAndM2.java",
-    "src/y2026/m12/D23_NAndM4.java"
+    "src/y2026/m12/D23_NAndM4.java",
+    "src/y2026/m12/D23_HideAndSeek.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2010,6 +2011,28 @@
           "note": "명시적 스택 DFS, 15분"
         }
       ]
+    },
+    "boj:1697": {
+      "id": "boj:1697",
+      "platform": "boj",
+      "title": "Hide And Seek",
+      "url": "https://www.acmicpc.net/problem/1697",
+      "tags": [
+        "bfs",
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-23",
+      "last_date": "2026-12-23",
+      "file": "src/y2026/m12/D23_HideAndSeek.java",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "result": "solved",
+          "minutes": 26
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2488,6 +2511,18 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:1697",
+      "title": "숨바꼭질",
+      "date": "2026-12-23",
+      "reason": "커리큘럼 ★★★ 현재 단계의 다음 문제, 오늘 추가 요청",
+      "tags": [
+        "bfs",
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2630,10 +2665,10 @@
       "last_date": "2026-12-21"
     },
     "bfs": {
-      "solved": 6,
+      "solved": 7,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     },
     "dfs": {
       "solved": 4,
@@ -2654,12 +2689,12 @@
       "last_date": "2026-12-23"
     },
     "graph-traversal": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-23"
     }
   },
-  "updated_at": "2026-12-23T09:11:58",
+  "updated_at": "2026-12-23T17:00:18",
   "retagged": true
 }
