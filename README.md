@@ -12,6 +12,25 @@ src/
     └── BojRunner.java   # 표준 입출력(BOJ) 풀이용 러너
 ```
 
+## vim 연습장 (`raw/`)
+IDE 와 러너 없이 직접 작성하고 실행하는 공간. 주로 BOJ 문제를 푼다.
+
+```
+raw/
+└── {문제번호}/          # 예: 1002
+    ├── Main.java        # 제출 코드 그대로 (package, utils 없이 public class Main)
+    └── in.txt           # 테스트 입력 (예제 입력을 붙여 넣기)
+```
+
+```bash
+cd raw/1002
+javac --release 15 -encoding UTF-8 Main.java && java Main < in.txt
+```
+
+- BOJ 는 Java 15 까지 지원하므로 `--release 15` 로 컴파일한다.
+- `<` 는 PowerShell 에서 안 된다. `Get-Content in.txt | java Main` 을 쓴다.
+- `raw/` 풀이는 문제 추천 기록(`daily-problem`)에 자동으로 반영되지 않는다.
+
 ## 파일 형식
 - 파일명(= 클래스명)은 `D{dd}_{ProblemName}` — 날짜가 앞이라 폴더 안에서 날짜순으로 정렬된다.
     - 예: `src/y2026/m08/D10_GreatestCommonDivisorOfStrings.java`
