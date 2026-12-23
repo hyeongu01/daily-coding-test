@@ -29,3 +29,6 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+## Java 클래스파일 미포함 ##
+raw/*/Main.class
