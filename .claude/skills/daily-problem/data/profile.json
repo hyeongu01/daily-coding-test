@@ -90,7 +90,8 @@
     "src/y2026/m12/D23_HideAndSeek.java",
     "src/y2026/m12/D23_RobotVacuum.java",
     "src/y2026/m12/D24_AC.java",
-    "src/y2026/m12/D24_WordConversion.java"
+    "src/y2026/m12/D24_WordConversion.java",
+    "src/y2026/m12/D24_InsertOperators.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2111,6 +2112,28 @@
           "note": "BFS 로 직접 풀이, 20분"
         }
       ]
+    },
+    "boj:14888": {
+      "id": "boj:14888",
+      "platform": "boj",
+      "title": "Insert Operators",
+      "url": "https://www.acmicpc.net/problem/14888",
+      "tags": [
+        "backtracking"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "file": "src/y2026/m12/D24_InsertOperators.java",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "solved",
+          "minutes": 35,
+          "note": "명시적 스택 DFS, 35분. 음수 나눗셈 처리를 불필요하게 직접 구현"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2640,6 +2663,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:14888",
+      "title": "연산자 끼워넣기",
+      "date": "2026-12-24",
+      "reason": "커리큘럼 ★★★ 현재 단계, BOJ 추가 요청",
+      "tags": [
+        "backtracking",
+        "brute-force"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2800,10 +2835,10 @@
       "last_date": "2026-12-19"
     },
     "backtracking": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-23"
+      "last_date": "2026-12-24"
     },
     "graph-traversal": {
       "solved": 7,
@@ -2824,6 +2859,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-24T09:37:48",
+  "updated_at": "2026-12-24T12:22:31",
   "retagged": true
 }
