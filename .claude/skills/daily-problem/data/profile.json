@@ -89,7 +89,8 @@
     "src/y2026/m12/D23_NAndM4.java",
     "src/y2026/m12/D23_HideAndSeek.java",
     "src/y2026/m12/D23_RobotVacuum.java",
-    "src/y2026/m12/D24_AC.java"
+    "src/y2026/m12/D24_AC.java",
+    "src/y2026/m12/D24_WordConversion.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2087,6 +2088,29 @@
           "result": "solved"
         }
       ]
+    },
+    "programmers:43163": {
+      "id": "programmers:43163",
+      "platform": "programmers",
+      "title": "Word Conversion",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43163",
+      "tags": [
+        "graph-traversal",
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-24",
+      "last_date": "2026-12-24",
+      "file": "src/y2026/m12/D24_WordConversion.java",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "result": "solved",
+          "minutes": 20,
+          "note": "BFS 로 직접 풀이, 20분"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2603,11 +2627,24 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:43163",
+      "title": "단어 변환",
+      "date": "2026-12-24",
+      "reason": "커리큘럼 ★★★ 현재 단계의 남은 문제, 최근 BOJ 연속이라 프로그래머스로 전환",
+      "tags": [
+        "bfs",
+        "graph",
+        "string"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 18,
+      "solved": 19,
       "gave_up": 1,
       "solving": 0,
       "last_date": "2026-12-24"
@@ -2769,10 +2806,10 @@
       "last_date": "2026-12-23"
     },
     "graph-traversal": {
-      "solved": 6,
+      "solved": 7,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-23"
+      "last_date": "2026-12-24"
     },
     "deque": {
       "solved": 1,
@@ -2787,6 +2824,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-24T01:24:48",
+  "updated_at": "2026-12-24T09:37:48",
   "retagged": true
 }
