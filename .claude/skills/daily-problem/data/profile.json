@@ -91,7 +91,8 @@
     "src/y2026/m12/D23_RobotVacuum.java",
     "src/y2026/m12/D24_AC.java",
     "src/y2026/m12/D24_WordConversion.java",
-    "src/y2026/m12/D24_InsertOperators.java"
+    "src/y2026/m12/D24_InsertOperators.java",
+    "src/y2026/m12/D25_Snake.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2134,6 +2135,31 @@
           "note": "명시적 스택 DFS, 35분. 음수 나눗셈 처리를 불필요하게 직접 구현"
         }
       ]
+    },
+    "boj:3190": {
+      "id": "boj:3190",
+      "platform": "boj",
+      "title": "Snake",
+      "url": "https://www.acmicpc.net/problem/3190",
+      "tags": [
+        "simulation",
+        "queue",
+        "deque",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "file": "src/y2026/m12/D25_Snake.java",
+      "history": [
+        {
+          "date": "2026-12-25",
+          "result": "solved",
+          "minutes": 60,
+          "note": "방향을 격자에 기록하고 머리/꼬리만 추적"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2675,6 +2701,20 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:3190",
+      "title": "뱀",
+      "date": "2026-12-25",
+      "reason": "커리큘럼 2단계 ★★★ 구현 유형, 탐색 문제가 이어져 유형 전환",
+      "tags": [
+        "simulation",
+        "queue",
+        "deque",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2745,10 +2785,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 12,
+      "solved": 13,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-25"
     },
     "heap": {
       "solved": 4,
@@ -2763,10 +2803,10 @@
       "last_date": "2026-12-21"
     },
     "matrix": {
-      "solved": 12,
+      "solved": 13,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-23"
+      "last_date": "2026-12-25"
     },
     "linked-list": {
       "solved": 5,
@@ -2781,10 +2821,10 @@
       "last_date": "2026-12-23"
     },
     "queue": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-25"
     },
     "tree": {
       "solved": 4,
@@ -2847,10 +2887,10 @@
       "last_date": "2026-12-24"
     },
     "deque": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-25"
     },
     "parsing": {
       "solved": 1,
@@ -2859,6 +2899,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-24T12:22:31",
+  "updated_at": "2026-12-27T21:46:59",
   "retagged": true
 }
