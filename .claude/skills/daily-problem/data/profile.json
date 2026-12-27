@@ -92,7 +92,8 @@
     "src/y2026/m12/D24_AC.java",
     "src/y2026/m12/D24_WordConversion.java",
     "src/y2026/m12/D24_InsertOperators.java",
-    "src/y2026/m12/D25_Snake.java"
+    "src/y2026/m12/D25_Snake.java",
+    "src/y2026/m12/D27_NumberOfDigits.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2160,6 +2161,28 @@
           "note": "방향을 격자에 기록하고 머리/꼬리만 추적"
         }
       ]
+    },
+    "boj:2577": {
+      "id": "boj:2577",
+      "platform": "boj",
+      "title": "Number Of Digits",
+      "url": "https://www.acmicpc.net/problem/2577",
+      "tags": [
+        "array",
+        "math",
+        "string"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-27",
+      "last_date": "2026-12-27",
+      "file": "src/y2026/m12/D27_NumberOfDigits.java",
+      "history": [
+        {
+          "date": "2026-12-27",
+          "result": "solved"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2719,10 +2742,10 @@
   ],
   "topics": {
     "string": {
-      "solved": 19,
+      "solved": 20,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-27"
     },
     "hash-map": {
       "solved": 11,
@@ -2737,10 +2760,10 @@
       "last_date": "2026-12-14"
     },
     "math": {
-      "solved": 6,
+      "solved": 7,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-11-20"
+      "last_date": "2026-12-27"
     },
     "greedy": {
       "solved": 9,
@@ -2749,10 +2772,10 @@
       "last_date": "2026-12-11"
     },
     "array": {
-      "solved": 30,
+      "solved": 31,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-27"
     },
     "two-pointers": {
       "solved": 10,
@@ -2899,6 +2922,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-27T21:46:59",
+  "updated_at": "2026-12-27T22:01:37",
   "retagged": true
 }
