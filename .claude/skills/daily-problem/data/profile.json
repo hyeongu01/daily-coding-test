@@ -93,7 +93,8 @@
     "src/y2026/m12/D24_WordConversion.java",
     "src/y2026/m12/D24_InsertOperators.java",
     "src/y2026/m12/D25_Snake.java",
-    "src/y2026/m12/D27_NumberOfDigits.java"
+    "src/y2026/m12/D27_NumberOfDigits.java",
+    "src/y2026/m12/D28_Laboratory.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2183,6 +2184,32 @@
           "result": "solved"
         }
       ]
+    },
+    "boj:14502": {
+      "id": "boj:14502",
+      "platform": "boj",
+      "title": "Laboratory",
+      "url": "https://www.acmicpc.net/problem/14502",
+      "tags": [
+        "simulation",
+        "matrix",
+        "graph",
+        "dfs",
+        "brute-force"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "file": "src/y2026/m12/D28_Laboratory.java",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "result": "solved",
+          "minutes": 60,
+          "note": "구상 40분, 3중 반복문 j/i 오타 디버깅 10분 이상"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2738,6 +2765,21 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:14502",
+      "title": "연구소",
+      "date": "2026-12-28",
+      "reason": "커리큘럼 ★★★ 미풀이, 익숙한 요소를 결합하는 한 단계",
+      "tags": [
+        "graph",
+        "bfs",
+        "brute-force",
+        "simulation",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2808,10 +2850,10 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 13,
+      "solved": 14,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-25"
+      "last_date": "2026-12-28"
     },
     "heap": {
       "solved": 4,
@@ -2826,10 +2868,10 @@
       "last_date": "2026-12-21"
     },
     "matrix": {
-      "solved": 13,
+      "solved": 14,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-25"
+      "last_date": "2026-12-28"
     },
     "linked-list": {
       "solved": 5,
@@ -2862,10 +2904,10 @@
       "last_date": "2026-12-24"
     },
     "brute-force": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-28"
     },
     "bit-manipulation": {
       "solved": 1,
@@ -2874,10 +2916,10 @@
       "last_date": "2026-12-15"
     },
     "graph": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-28"
     },
     "bfs": {
       "solved": 7,
@@ -2886,10 +2928,10 @@
       "last_date": "2026-12-23"
     },
     "dfs": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-23"
+      "last_date": "2026-12-28"
     },
     "binary-search": {
       "solved": 1,
@@ -2922,6 +2964,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-27T22:01:37",
+  "updated_at": "2026-12-28T10:38:07",
   "retagged": true
 }
