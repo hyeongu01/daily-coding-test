@@ -95,7 +95,8 @@
     "src/y2026/m12/D25_Snake.java",
     "src/y2026/m12/D27_NumberOfDigits.java",
     "src/y2026/m12/D28_Laboratory.java",
-    "src/y2026/m12/D28_ConnectedComponents.java"
+    "src/y2026/m12/D28_ConnectedComponents.java",
+    "src/y2026/m12/D28_StackSequence.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2233,6 +2234,28 @@
           "note": "검색 없이 바로 풀이(시간은 파일 시각 추정)"
         }
       ]
+    },
+    "boj:1874": {
+      "id": "boj:1874",
+      "platform": "boj",
+      "title": "Stack Sequence",
+      "url": "https://www.acmicpc.net/problem/1874",
+      "tags": [
+        "stack",
+        "simulation"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "file": "src/y2026/m12/D28_StackSequence.java",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "result": "solved",
+          "minutes": 18
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2817,6 +2840,17 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:1874",
+      "title": "스택 수열",
+      "date": "2026-12-28",
+      "reason": "커리큘럼 ★★★ 현재 단계의 미풀이 문제, 최근 탐색 유형이 이어져 전환",
+      "tags": [
+        "stack"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2875,10 +2909,10 @@
       "last_date": "2026-11-24"
     },
     "stack": {
-      "solved": 13,
+      "solved": 14,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-22"
+      "last_date": "2026-12-28"
     },
     "monotonic-stack": {
       "solved": 6,
@@ -2887,7 +2921,7 @@
       "last_date": "2026-12-11"
     },
     "simulation": {
-      "solved": 14,
+      "solved": 15,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-28"
@@ -3001,6 +3035,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-28T13:54:34",
+  "updated_at": "2026-12-28T16:21:18",
   "retagged": true
 }
