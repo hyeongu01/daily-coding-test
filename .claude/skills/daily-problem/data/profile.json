@@ -96,7 +96,8 @@
     "src/y2026/m12/D27_NumberOfDigits.java",
     "src/y2026/m12/D28_Laboratory.java",
     "src/y2026/m12/D28_ConnectedComponents.java",
-    "src/y2026/m12/D28_StackSequence.java"
+    "src/y2026/m12/D28_StackSequence.java",
+    "src/y2026/m12/D28_PhoneBook.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2256,6 +2257,28 @@
           "minutes": 18
         }
       ]
+    },
+    "programmers:42577": {
+      "id": "programmers:42577",
+      "platform": "programmers",
+      "title": "Phone Book",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42577",
+      "tags": [
+        "string"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "file": "src/y2026/m12/D28_PhoneBook.java",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "result": "solved",
+          "minutes": 21,
+          "note": "길이별 접두어를 HashSet 으로 조회 (시간은 파일 시각 추정)"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2851,14 +2874,27 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42577",
+      "title": "전화번호 목록",
+      "date": "2026-12-28",
+      "reason": "약점 주제 보강, BOJ 가 이어져 프로그래머스로 전환",
+      "tags": [
+        "hash-set",
+        "string",
+        "sorting"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 20,
+      "solved": 21,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-27"
+      "last_date": "2026-12-28"
     },
     "hash-map": {
       "solved": 11,
@@ -3035,6 +3071,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-28T16:21:18",
+  "updated_at": "2026-12-28T17:58:56",
   "retagged": true
 }
