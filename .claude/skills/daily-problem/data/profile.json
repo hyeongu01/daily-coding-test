@@ -94,7 +94,8 @@
     "src/y2026/m12/D24_InsertOperators.java",
     "src/y2026/m12/D25_Snake.java",
     "src/y2026/m12/D27_NumberOfDigits.java",
-    "src/y2026/m12/D28_Laboratory.java"
+    "src/y2026/m12/D28_Laboratory.java",
+    "src/y2026/m12/D28_ConnectedComponents.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2210,6 +2211,28 @@
           "note": "구상 40분, 3중 반복문 j/i 오타 디버깅 10분 이상"
         }
       ]
+    },
+    "boj:11724": {
+      "id": "boj:11724",
+      "platform": "boj",
+      "title": "Connected Components",
+      "url": "https://www.acmicpc.net/problem/11724",
+      "tags": [
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-28",
+      "last_date": "2026-12-28",
+      "file": "src/y2026/m12/D28_ConnectedComponents.java",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "result": "solved",
+          "minutes": 17,
+          "note": "검색 없이 바로 풀이(시간은 파일 시각 추정)"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2780,6 +2803,20 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:11724",
+      "title": "연결 요소의 개수",
+      "date": "2026-12-28",
+      "reason": "복습 슬롯: 지난주 막혔던 문제와 이어지는 변형을 검색 없이 풀기",
+      "tags": [
+        "graph",
+        "dfs",
+        "bfs",
+        "graph-traversal"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2946,10 +2983,10 @@
       "last_date": "2026-12-24"
     },
     "graph-traversal": {
-      "solved": 7,
+      "solved": 8,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-28"
     },
     "deque": {
       "solved": 2,
@@ -2964,6 +3001,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-28T10:38:07",
+  "updated_at": "2026-12-28T13:54:34",
   "retagged": true
 }
