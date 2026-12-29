@@ -101,7 +101,8 @@
     "src/y2026/m12/D29_NQueen.java",
     "src/y2026/m12/D29_OneTwoThreeAddition.java",
     "src/y2026/m12/D29_UnfinishedRunner.java",
-    "src/y2026/m12/D29_LargestNumber.java"
+    "src/y2026/m12/D29_LargestNumber.java",
+    "src/y2026/m12/D29_RangeSum4.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2373,6 +2374,29 @@
           "minutes": 73
         }
       ]
+    },
+    "boj:11659": {
+      "id": "boj:11659",
+      "platform": "boj",
+      "title": "Range Sum 4",
+      "url": "https://www.acmicpc.net/problem/11659",
+      "tags": [
+        "prefix-sum",
+        "array"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_RangeSum4.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "minutes": 27,
+          "note": "풀이 시간은 파일 시각 기준 추정치"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3028,6 +3052,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:11659",
+      "title": "구간 합 구하기 4",
+      "date": "2026-12-29",
+      "reason": "약점 보강: 35일간 안 다룬 주제, 커리큘럼 3단계 진입",
+      "tags": [
+        "prefix-sum",
+        "array"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3062,10 +3098,10 @@
       "last_date": "2026-12-11"
     },
     "array": {
-      "solved": 31,
+      "solved": 32,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-27"
+      "last_date": "2026-12-29"
     },
     "two-pointers": {
       "solved": 10,
@@ -3080,10 +3116,10 @@
       "last_date": "2026-11-20"
     },
     "prefix-sum": {
-      "solved": 5,
+      "solved": 6,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-11-24"
+      "last_date": "2026-12-29"
     },
     "stack": {
       "solved": 14,
@@ -3218,6 +3254,6 @@
       "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T12:57:37",
+  "updated_at": "2026-12-29T22:55:27",
   "retagged": true
 }
