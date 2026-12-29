@@ -98,7 +98,8 @@
     "src/y2026/m12/D28_ConnectedComponents.java",
     "src/y2026/m12/D28_StackSequence.java",
     "src/y2026/m12/D28_PhoneBook.java",
-    "src/y2026/m12/D29_NQueen.java"
+    "src/y2026/m12/D29_NQueen.java",
+    "src/y2026/m12/D29_OneTwoThreeAddition.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2303,6 +2304,28 @@
           "note": "재귀로 풀이, 보드에 공격 칸 표시 후 복원"
         }
       ]
+    },
+    "boj:9095": {
+      "id": "boj:9095",
+      "platform": "boj",
+      "title": "One Two Three Addition",
+      "url": "https://www.acmicpc.net/problem/9095",
+      "tags": [
+        "dp"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_OneTwoThreeAddition.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "minutes": 20,
+          "note": "시간은 파일 시각 기준 추정. 상향식 DP"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2923,6 +2946,17 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:9095",
+      "title": "1, 2, 3 더하기",
+      "date": "2026-12-29",
+      "reason": "신규 주제 입문, 커리큘럼 다음 단계 첫 문제",
+      "tags": [
+        "dp"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3105,8 +3139,14 @@
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-24"
+    },
+    "dp": {
+      "solved": 1,
+      "gave_up": 0,
+      "solving": 0,
+      "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T09:42:49",
+  "updated_at": "2026-12-29T11:13:24",
   "retagged": true
 }
