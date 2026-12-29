@@ -100,7 +100,8 @@
     "src/y2026/m12/D28_PhoneBook.java",
     "src/y2026/m12/D29_NQueen.java",
     "src/y2026/m12/D29_OneTwoThreeAddition.java",
-    "src/y2026/m12/D29_UnfinishedRunner.java"
+    "src/y2026/m12/D29_UnfinishedRunner.java",
+    "src/y2026/m12/D29_LargestNumber.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2349,6 +2350,29 @@
           "note": "시간은 파일 시각 기준 추정. 해시맵 개수 세기"
         }
       ]
+    },
+    "programmers:42746": {
+      "id": "programmers:42746",
+      "platform": "programmers",
+      "title": "Largest Number",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42746",
+      "tags": [
+        "string",
+        "sorting"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_LargestNumber.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "note": "73분(본인 확인). 비교 규칙에서 힌트 1회. 재귀 비교 함수로 풀고 이후 개선",
+          "minutes": 73
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2992,14 +3016,26 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42746",
+      "title": "가장 큰 수",
+      "date": "2026-12-29",
+      "reason": "중요도 높은 약점 주제 보강, 직전 easy 를 막힘 없이 풀어 한 단계 상향",
+      "tags": [
+        "sorting",
+        "string"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
     "string": {
-      "solved": 21,
+      "solved": 22,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-28"
+      "last_date": "2026-12-29"
     },
     "hash-map": {
       "solved": 12,
@@ -3074,10 +3110,10 @@
       "last_date": "2026-12-08"
     },
     "sorting": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 1,
       "solving": 0,
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-29"
     },
     "matrix": {
       "solved": 14,
@@ -3182,6 +3218,6 @@
       "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T11:29:46",
+  "updated_at": "2026-12-29T12:57:37",
   "retagged": true
 }
