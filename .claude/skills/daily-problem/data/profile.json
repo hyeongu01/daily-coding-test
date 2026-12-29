@@ -99,7 +99,8 @@
     "src/y2026/m12/D28_StackSequence.java",
     "src/y2026/m12/D28_PhoneBook.java",
     "src/y2026/m12/D29_NQueen.java",
-    "src/y2026/m12/D29_OneTwoThreeAddition.java"
+    "src/y2026/m12/D29_OneTwoThreeAddition.java",
+    "src/y2026/m12/D29_UnfinishedRunner.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2326,6 +2327,28 @@
           "note": "시간은 파일 시각 기준 추정. 상향식 DP"
         }
       ]
+    },
+    "programmers:42576": {
+      "id": "programmers:42576",
+      "platform": "programmers",
+      "title": "Unfinished Runner",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42576",
+      "tags": [
+        "hash-map"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_UnfinishedRunner.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "minutes": 9,
+          "note": "시간은 파일 시각 기준 추정. 해시맵 개수 세기"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2957,6 +2980,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42576",
+      "title": "완주하지 못한 선수",
+      "date": "2026-12-29",
+      "reason": "필수 체크리스트 미풀이, 약점 보강, 플랫폼 교대",
+      "tags": [
+        "hash-map",
+        "sorting"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -2967,10 +3002,10 @@
       "last_date": "2026-12-28"
     },
     "hash-map": {
-      "solved": 11,
+      "solved": 12,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-14"
+      "last_date": "2026-12-29"
     },
     "sliding-window": {
       "solved": 7,
@@ -3147,6 +3182,6 @@
       "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T11:13:24",
+  "updated_at": "2026-12-29T11:29:46",
   "retagged": true
 }
