@@ -102,7 +102,8 @@
     "src/y2026/m12/D29_OneTwoThreeAddition.java",
     "src/y2026/m12/D29_UnfinishedRunner.java",
     "src/y2026/m12/D29_LargestNumber.java",
-    "src/y2026/m12/D29_RangeSum4.java"
+    "src/y2026/m12/D29_RangeSum4.java",
+    "src/y2026/m12/D29_GymClothes.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2397,6 +2398,29 @@
           "note": "풀이 시간은 파일 시각 기준 추정치"
         }
       ]
+    },
+    "programmers:42862": {
+      "id": "programmers:42862",
+      "platform": "programmers",
+      "title": "Gym Clothes",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42862",
+      "tags": [
+        "greedy",
+        "array"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_GymClothes.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "minutes": 29,
+          "note": "풀이 시간은 파일 시각 기준 추정치"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3064,6 +3088,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42862",
+      "title": "체육복",
+      "date": "2026-12-29",
+      "reason": "약점 보강: 포기 이력 2건인 주제, 커리큘럼 체크리스트, 한 단계 낮춘 난이도",
+      "tags": [
+        "greedy",
+        "array"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3092,13 +3128,13 @@
       "last_date": "2026-12-27"
     },
     "greedy": {
-      "solved": 9,
+      "solved": 10,
       "gave_up": 2,
       "solving": 0,
-      "last_date": "2026-12-11"
+      "last_date": "2026-12-29"
     },
     "array": {
-      "solved": 32,
+      "solved": 33,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-29"
@@ -3254,6 +3290,6 @@
       "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T22:55:27",
+  "updated_at": "2026-12-29T23:28:33",
   "retagged": true
 }
