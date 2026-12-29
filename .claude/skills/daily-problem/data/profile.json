@@ -97,7 +97,8 @@
     "src/y2026/m12/D28_Laboratory.java",
     "src/y2026/m12/D28_ConnectedComponents.java",
     "src/y2026/m12/D28_StackSequence.java",
-    "src/y2026/m12/D28_PhoneBook.java"
+    "src/y2026/m12/D28_PhoneBook.java",
+    "src/y2026/m12/D29_NQueen.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2279,6 +2280,29 @@
           "note": "길이별 접두어를 HashSet 으로 조회 (시간은 파일 시각 추정)"
         }
       ]
+    },
+    "boj:9663": {
+      "id": "boj:9663",
+      "platform": "boj",
+      "title": "N Queen",
+      "url": "https://www.acmicpc.net/problem/9663",
+      "tags": [
+        "backtracking",
+        "brute-force"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "file": "src/y2026/m12/D29_NQueen.java",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "result": "solved",
+          "minutes": 40,
+          "note": "재귀로 풀이, 보드에 공격 칸 표시 후 복원"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -2887,6 +2911,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:9663",
+      "title": "N-Queen",
+      "date": "2026-12-29",
+      "reason": "커리큘럼 ★★★ 현재 단계의 남은 문제, 최근에 안 한 유형으로 전환, 골드4",
+      "tags": [
+        "backtracking",
+        "brute-force"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3011,10 +3047,10 @@
       "last_date": "2026-12-24"
     },
     "brute-force": {
-      "solved": 3,
+      "solved": 4,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-28"
+      "last_date": "2026-12-29"
     },
     "bit-manipulation": {
       "solved": 1,
@@ -3047,10 +3083,10 @@
       "last_date": "2026-12-19"
     },
     "backtracking": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-24"
+      "last_date": "2026-12-29"
     },
     "graph-traversal": {
       "solved": 8,
@@ -3071,6 +3107,6 @@
       "last_date": "2026-12-24"
     }
   },
-  "updated_at": "2026-12-28T17:58:56",
+  "updated_at": "2026-12-29T09:42:49",
   "retagged": true
 }
