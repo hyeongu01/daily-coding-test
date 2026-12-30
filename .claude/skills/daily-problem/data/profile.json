@@ -103,7 +103,8 @@
     "src/y2026/m12/D29_UnfinishedRunner.java",
     "src/y2026/m12/D29_LargestNumber.java",
     "src/y2026/m12/D29_RangeSum4.java",
-    "src/y2026/m12/D29_GymClothes.java"
+    "src/y2026/m12/D29_GymClothes.java",
+    "src/y2026/m12/D30_CuttingTrees.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2421,6 +2422,28 @@
           "note": "풀이 시간은 파일 시각 기준 추정치"
         }
       ]
+    },
+    "boj:2805": {
+      "id": "boj:2805",
+      "platform": "boj",
+      "title": "Cutting Trees",
+      "url": "https://www.acmicpc.net/problem/2805",
+      "tags": [
+        "binary-search",
+        "array"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "file": "src/y2026/m12/D30_CuttingTrees.java",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "result": "solved",
+          "note": "정렬+기울기 스윕으로 풀이(이분탐색 미사용). int 오버플로·캐스팅 위치에서 막혀 힌트 받음"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3100,6 +3123,18 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:2805",
+      "title": "나무 자르기",
+      "date": "2026-12-30",
+      "reason": "약점 보강: 풀이 1개뿐인 주제, 11일 경과. PCCP 대비, 커리큘럼 체크리스트",
+      "tags": [
+        "binary-search",
+        "array"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3134,10 +3169,10 @@
       "last_date": "2026-12-29"
     },
     "array": {
-      "solved": 33,
+      "solved": 34,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-29"
+      "last_date": "2026-12-30"
     },
     "two-pointers": {
       "solved": 10,
@@ -3254,10 +3289,10 @@
       "last_date": "2026-12-28"
     },
     "binary-search": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-19"
+      "last_date": "2026-12-30"
     },
     "backtracking": {
       "solved": 5,
@@ -3290,6 +3325,6 @@
       "last_date": "2026-12-29"
     }
   },
-  "updated_at": "2026-12-29T23:28:33",
+  "updated_at": "2026-12-30T09:58:57",
   "retagged": true
 }
