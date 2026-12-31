@@ -107,7 +107,8 @@
     "src/y2026/m12/D30_CuttingTrees.java",
     "src/y2026/m12/D30_IntegerTriangle.java",
     "src/y2026/m12/D31_MeetingRoomAssignment.java",
-    "src/y2026/m12/D31_ATM.java"
+    "src/y2026/m12/D31_ATM.java",
+    "src/y2026/m12/D31_WayToSchool.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2520,6 +2521,29 @@
           "note": "힌트 추가 없이 풀이, 시간은 파일 시각 기준 추정"
         }
       ]
+    },
+    "programmers:42898": {
+      "id": "programmers:42898",
+      "platform": "programmers",
+      "title": "Way To School",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42898",
+      "tags": [
+        "dp",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "file": "src/y2026/m12/D31_WayToSchool.java",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "result": "solved",
+          "minutes": 38,
+          "note": "시간은 파일 시각 기준 추정"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3247,6 +3271,18 @@
       ],
       "difficulty": "easy",
       "outcome": "solved"
+    },
+    {
+      "id": "programmers:42898",
+      "title": "등굣길",
+      "date": "2026-12-31",
+      "reason": "커리큘럼 ★★ 미풀이, 정수 삼각형과 같은 난이도로 다지기, PCCP 대비 프로그래머스",
+      "tags": [
+        "dp",
+        "matrix"
+      ],
+      "difficulty": "medium",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3335,10 +3371,10 @@
       "last_date": "2026-12-31"
     },
     "matrix": {
-      "solved": 14,
+      "solved": 15,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-28"
+      "last_date": "2026-12-31"
     },
     "linked-list": {
       "solved": 5,
@@ -3431,12 +3467,12 @@
       "last_date": "2026-12-24"
     },
     "dp": {
-      "solved": 2,
+      "solved": 3,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-30"
+      "last_date": "2026-12-31"
     }
   },
-  "updated_at": "2026-12-31T15:58:25",
+  "updated_at": "2026-12-31T16:45:03",
   "retagged": true
 }
