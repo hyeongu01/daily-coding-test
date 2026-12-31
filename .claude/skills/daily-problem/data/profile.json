@@ -106,7 +106,8 @@
     "src/y2026/m12/D29_GymClothes.java",
     "src/y2026/m12/D30_CuttingTrees.java",
     "src/y2026/m12/D30_IntegerTriangle.java",
-    "src/y2026/m12/D31_MeetingRoomAssignment.java"
+    "src/y2026/m12/D31_MeetingRoomAssignment.java",
+    "src/y2026/m12/D31_ATM.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2496,6 +2497,29 @@
           "note": "힌트 받고 통과(정렬 기준을 알려 줌). 사용자가 나중에 다시 추천해 달라고 함(2026-12-31). 2027-01-04 이후 힌트 없이 재풀이"
         }
       ]
+    },
+    "boj:11399": {
+      "id": "boj:11399",
+      "platform": "boj",
+      "title": "A T M",
+      "url": "https://www.acmicpc.net/problem/11399",
+      "tags": [
+        "greedy",
+        "sorting"
+      ],
+      "difficulty": "easy",
+      "status": "solved",
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "file": "src/y2026/m12/D31_ATM.java",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "result": "solved",
+          "minutes": 8,
+          "note": "힌트 추가 없이 풀이, 시간은 파일 시각 기준 추정"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3211,6 +3235,18 @@
       ],
       "difficulty": "medium",
       "outcome": "solved"
+    },
+    {
+      "id": "boj:11399",
+      "title": "ATM",
+      "date": "2026-12-31",
+      "reason": "회의실 배정 포기 직후, 같은 패턴의 한 단계 쉬운 문제로 다지기",
+      "tags": [
+        "greedy",
+        "sorting"
+      ],
+      "difficulty": "easy",
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3239,7 +3275,7 @@
       "last_date": "2026-12-27"
     },
     "greedy": {
-      "solved": 10,
+      "solved": 11,
       "gave_up": 3,
       "solving": 0,
       "last_date": "2026-12-31"
@@ -3293,7 +3329,7 @@
       "last_date": "2026-12-08"
     },
     "sorting": {
-      "solved": 4,
+      "solved": 5,
       "gave_up": 2,
       "solving": 0,
       "last_date": "2026-12-31"
@@ -3401,6 +3437,6 @@
       "last_date": "2026-12-30"
     }
   },
-  "updated_at": "2026-12-31T14:47:08",
+  "updated_at": "2026-12-31T15:58:25",
   "retagged": true
 }
