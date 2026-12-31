@@ -104,7 +104,8 @@
     "src/y2026/m12/D29_LargestNumber.java",
     "src/y2026/m12/D29_RangeSum4.java",
     "src/y2026/m12/D29_GymClothes.java",
-    "src/y2026/m12/D30_CuttingTrees.java"
+    "src/y2026/m12/D30_CuttingTrees.java",
+    "src/y2026/m12/D30_IntegerTriangle.java"
   ],
   "problems": {
     "leetcode:longest-substring-without-repeating-characters": {
@@ -2444,6 +2445,29 @@
           "note": "정렬+기울기 스윕으로 풀이(이분탐색 미사용). int 오버플로·캐스팅 위치에서 막혀 힌트 받음"
         }
       ]
+    },
+    "programmers:43105": {
+      "id": "programmers:43105",
+      "platform": "programmers",
+      "title": "Integer Triangle",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/43105",
+      "tags": [
+        "dp",
+        "array"
+      ],
+      "difficulty": "medium",
+      "status": "solved",
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "file": "src/y2026/m12/D30_IntegerTriangle.java",
+      "history": [
+        {
+          "date": "2026-12-30",
+          "result": "solved",
+          "minutes": 53,
+          "note": "첫 BFS 풀이 시간초과(사용자 보고), 이중 반복문 DP로 통과"
+        }
+      ]
     }
   },
   "recommendations": [
@@ -3146,7 +3170,7 @@
         "array"
       ],
       "difficulty": "medium",
-      "outcome": null
+      "outcome": "solved"
     }
   ],
   "topics": {
@@ -3181,7 +3205,7 @@
       "last_date": "2026-12-29"
     },
     "array": {
-      "solved": 34,
+      "solved": 35,
       "gave_up": 0,
       "solving": 0,
       "last_date": "2026-12-30"
@@ -3331,12 +3355,12 @@
       "last_date": "2026-12-24"
     },
     "dp": {
-      "solved": 1,
+      "solved": 2,
       "gave_up": 0,
       "solving": 0,
-      "last_date": "2026-12-29"
+      "last_date": "2026-12-30"
     }
   },
-  "updated_at": "2026-12-30T17:13:32",
+  "updated_at": "2026-12-31T10:10:04",
   "retagged": true
 }
